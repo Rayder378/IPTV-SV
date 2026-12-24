@@ -1,6 +1,6 @@
 # 📡 Reporte de estado de canales
 
-**Última verificación:** 2026-12-23 22:35:25 UTC
+**Última verificación:** 2026-12-24 13:07:27 UTC
 
 > ⚠️ **Nota importante:** este reporte se genera automáticamente desde servidores de GitHub Actions (ubicados en EE.UU./Europa). Un canal puede aparecer como caído sin estarlo realmente para el usuario final, por:
 >
@@ -14,14 +14,14 @@
 
 | Total canales | ✅ OK | ❌ Caídos/Error |
 |---|---|---|
-| 2463 | 1680 | 783 |
+| 2463 | 1689 | 774 |
 
 ## ../IPTVSV.m3u
 
-**Total:** 1890 &nbsp;|&nbsp; **OK:** 1460 &nbsp;|&nbsp; **Caídos:** 430
+**Total:** 1890 &nbsp;|&nbsp; **OK:** 1469 &nbsp;|&nbsp; **Caídos:** 421
 
 <details>
-<summary><strong>Anime</strong> (8 caídos)</summary>
+<summary><strong>Anime</strong> (9 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
@@ -33,11 +33,12 @@
 | ETC TV (Chile)[Opc.2] | 🔴 TIMEOUT (no respondió a tiempo) |
 | Anime Presente | 🔴 TIMEOUT (no respondió a tiempo) |
 | Zyoon TV HD (Chile) | 🔴 HTTP 404 |
+| Macross TV | 🔴 HTTP 502 |
 
 </details>
 
 <details>
-<summary><strong>Argentina</strong> (14 caídos)</summary>
+<summary><strong>Argentina</strong> (12 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
@@ -45,15 +46,13 @@
 | Telefe Internacional SD (Argentina) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Telefe Rosario HD [Dailymotion] (Argentina) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Telefe Buenos Aires HD | 🟡 *(posible falso positivo)* HTTP 403 |
-| Canal 7 Neuquén (Neuquén)[Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Telefe HD [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Canal 9 Chabas | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Canal 9 Tele Vida Mendoza HD [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Net TV HD (Buenos Aires) No 24/7] | 🟡 *(posible falso positivo)* HTTP 403 |
-| Canal 2 Misiones (Misiones) | 🔴 TIMEOUT (no respondió a tiempo) |
+| Tele Posadas [No 24/7] | 🔴 HTTP 404 |
 | Ciudad Magazine SD (Buenos Aires) [No 24/7][Geo-Blocked] | 🟡 *(posible falso positivo)* TIMEOUT (no respondió a tiempo) |
 | Canal 9 Tele Vida Mendoza SD [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 |
-| Canal 12 Puerto Madryn (Chubut) | 🔴 TIMEOUT (no respondió a tiempo) |
 | CineAR [Geo-Blocked] | 🟡 *(posible falso positivo)* TIMEOUT (no respondió a tiempo) |
 
 </details>
@@ -64,8 +63,8 @@
 | Canal | Motivo |
 |---|---|
 | Bolivisión LPZ (La Paz) | 🟡 *(posible falso positivo)* HTTP 403 |
-| Red Chuquisaqueña | 🔴 HTTP 404 |
 | Bolivia TV | 🔴 HTTP 404 |
+| Red Chuquisaqueña | 🔴 HTTP 404 |
 
 </details>
 
@@ -78,31 +77,30 @@
 | ChileVisión HD (Geo-Blocked)[Opc.2] | 🟡 *(posible falso positivo)* HTTP 403 |
 | 13 Internacional HD (Nacional) | 🔴 HTTP 404 |
 | Aysén TV HD [No 24/7] (Puerto Aysén - Aysén) | 🔴 HTTP 404 |
-| La Red HD (Nacional)[Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 (con SSL inválido) |
 | ChileVisión Deportes (Nacional) [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 |
-| TVN HD (Nacional) [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 (con SSL inválido) |
 | La Red SD (Nacional)[Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
+| TVN HD (Nacional) [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 (con SSL inválido) |
+| La Red HD (Nacional)[Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 (con SSL inválido) |
 | ChileVisión HD [Opc.4] | 🟡 *(posible falso positivo)* HTTP 403 |
 
 </details>
 
 <details>
-<summary><strong>Cine / Películas</strong> (17 caídos)</summary>
+<summary><strong>Cine / Películas</strong> (16 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| Cine Estrella | 🔴 HTTP 404 |
-| Cine en Español | 🟡 *(posible falso positivo)* HTTP 403 |
-| GAMTV.cr (Costa Rica) | 🟡 *(posible falso positivo)* HTTP 403 |
-| Suspenso (YouTube) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Todo Cine | 🔴 HTTP 404 |
-| Cine de Horror | 🟡 *(posible falso positivo)* HTTP 403 |
 | Nitro HD | 🟡 *(posible falso positivo)* HTTP 403 |
+| Cine en Español | 🟡 *(posible falso positivo)* HTTP 403 |
+| Cine Estrella | 🔴 HTTP 404 |
+| Suspenso (YouTube) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| Cine de Horror | 🟡 *(posible falso positivo)* HTTP 403 |
+| Todo Cine | 🔴 HTTP 404 |
 | ACCIÓN SIN PARAR (YouTube) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Canal Onza TV [No 24/7] | 🔴 HTTP 404 |
-| Marca TV [No 24/7] (Cotopaxi) | 🔴 HTTP 404 |
-| Retrox TV [No 24/7] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Atacama TV [Not 24/7] (Copiapó - Atacama) | 🔴 HTTP 404 |
+| Retrox TV [No 24/7] | 🟡 *(posible falso positivo)* HTTP 403 |
+| Fabian Vision [No 24/7] | 🔴 HTTP 404 |
 | TeleCine TV [No 24/7] | 🔴 HTTP 404 |
 | Opinión Sur Cine [No 24/7] | 🔴 HTTP 404 |
 | Cine53 [No 24/7] | 🔴 HTTP 404 |
@@ -120,92 +118,84 @@
 | Universal Premiere HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | HBO2 HD [Opc.2] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Universal Crime HD [Opc.2] | 🔴 HTTP 404 |
-| Cinemax SD (Opc.3) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | TNT HD (Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
+| TNT HD (Opc.3) | 🔴 HTTP 404 |
+| Cinemax SD (Opc.3) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Cine Latino SD (Opc.3) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| Studio Universal SD (Opc.3) | 🔴 TIMEOUT (no respondió a tiempo) |
 | Golden Premiere [Opc.3] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Golden Premiere 2 [Opc.3] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| TNT HD (Opc.3) | 🔴 HTTP 404 |
-| CINE MEXICANO | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Warner Channel HD (Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
 | Cine Familiar HD (Opc.1) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Studio Universal SD (Opc.3) | 🔴 TIMEOUT (no respondió a tiempo) |
-| Space HD (Opc.2) | 🔴 HTTP 404 |
-| A3Cine HD | 🔴 HTTP 404 |
+| CINE MEXICANO | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | HBO Family HD(Opc.2) | 🔴 TIMEOUT (no respondió a tiempo) |
-| FMH Movies [Opc.2] | 🔴 HTTP 404 |
-| Space HD (Opc.3) | 🔴 HTTP 404 |
-| Warner Channel HD (Opc.1) | 🔴 TIMEOUT (no respondió a tiempo) |
-| FMH reWIND | 🟡 *(posible falso positivo)* HTTP 403 |
+| STAR Channel SD (Opc.3) | 🔴 HTTP 404 |
+| Space HD (Opc.2) | 🔴 HTTP 404 |
 | Cine Premium HD (Opc.1) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| FMH Family | 🔴 HTTP 404 |
-| FMH Movies SD [Opc.3] | 🔴 HTTP 404 |
+| Warner Channel HD (Opc.1) | 🔴 TIMEOUT (no respondió a tiempo) |
+| A3Cine HD | 🔴 HTTP 404 |
 | STAR Channel SD (Opc.1) | 🟡 *(posible falso positivo)* HTTP 403 |
-| CINE MEXICANO [Opc.2] | 🔴 TIMEOUT (no respondió a tiempo) |
+| FMH Movies [Opc.2] | 🔴 HTTP 404 |
+| FMH reWIND | 🟡 *(posible falso positivo)* HTTP 403 |
 | Cine Hispano HD (Opc.1) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Multipremier HD | 🔴 TIMEOUT (no respondió a tiempo) |
-| ComedyMax | 🔴 TIMEOUT (no respondió a tiempo) |
-| Holliwood TV | 🔴 TIMEOUT (no respondió a tiempo) |
-| STAR Channel SD (Opc.3) | 🔴 HTTP 404 |
+| FMH Family | 🔴 HTTP 404 |
+| Space HD (Opc.3) | 🔴 HTTP 404 |
+| FMH Movies SD [Opc.3] | 🔴 HTTP 404 |
+| CINE MEXICANO [Opc.2] | 🔴 TIMEOUT (no respondió a tiempo) |
 | HBO XTREME HD (Opc.3) | 🔴 TIMEOUT (no respondió a tiempo) |
 | Azteca Cinema HD | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| CINE MEXICANO [Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
 | De Película SD (Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
+| CINE MEXICANO [Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
+| ComedyMax | 🔴 TIMEOUT (no respondió a tiempo) |
+| Holliwood TV | 🔴 TIMEOUT (no respondió a tiempo) |
 | TCM SD (Opc.3) | 🔴 TIMEOUT (no respondió a tiempo) |
-| Bolliwood TV | 🔴 TIMEOUT (no respondió a tiempo) |
 | Golden EDGE SD | 🔴 TIMEOUT (no respondió a tiempo) |
+| Bolliwood TV | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
 
 <details>
-<summary><strong>Colombia</strong> (23 caídos)</summary>
+<summary><strong>Colombia</strong> (16 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| Teleantioquia HD (Antioquia / Regional) [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 |
-| RCN2 HD | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Telebolívar HD [No 24/7] (Bolívar) [Twitch] | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html' (no es video)) |
+| RCN2 HD | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Mas Norte TV HD [No 24/7] (Norte de Santander) | 🔴 HTTP 404 |
 | Teleislas SD [No 24/7] (San Andrés / Regional) [Opc.2] | 🟡 *(posible falso positivo)* HTTP 403 |
-| TV San Jorge HD [No 24/7] (Ocaña - Norte de Santander) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html' (no es video)) |
-| Telecaribe HD (Región Caribe / Regional) | 🟡 *(posible falso positivo)* HTTP 403 |
 | Canal Calima TV HD (URESTV)[No 24/7] (Cali / Valle del Cauca) | 🔴 HTTP 404 |
-| Canica TV SD [No 24.7](Cundinamarca) | 🔴 HTTP 404 |
+| TV San Jorge HD [No 24/7] (Ocaña - Norte de Santander) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html' (no es video)) |
 | Canal Capital [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 |
-| Ultra Casanare TV HD [No 24/7] (Casanare) | 🔴 HTTP 404 |
-| Telecaribe Plus HD (Región Caribe) | 🟡 *(posible falso positivo)* HTTP 403 |
-| HOGAR TV | 🟡 *(posible falso positivo)* HTTP 403 |
+| Canica TV SD [No 24.7](Cundinamarca) | 🔴 HTTP 404 |
 | Caracol HD [Opc.1] | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| HOGAR TV | 🟡 *(posible falso positivo)* HTTP 403 |
+| Ultra Casanare TV HD [No 24/7] (Casanare) | 🔴 HTTP 404 |
 | RCN HD [Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
-| Canal TRO HD (Santanderes / Regional) | 🟡 *(posible falso positivo)* HTTP 403 |
 | CNC Santander de Quilichao SD (Cauca) | 🔴 TIMEOUT (no respondió a tiempo) |
 | CNC Santander de Quilichao SD (Cauca)[Opc.2] | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Canal TRO Plus HD (Santanderes / Colombia) | 🟡 *(posible falso positivo)* HTTP 403 |
-| Telecafé [No 24/7] (Eje Cafetero / Regional) | 🟡 *(posible falso positivo)* HTTP 403 |
 | HOGAR TV[Opc.2] | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Telemedellín HD (Medellín - Antioquia) | 🟡 *(posible falso positivo)* HTTP 403 |
 | CNC Santander de Quilichao SD (Cauca)[Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
 
 <details>
-<summary><strong>Costa Rica</strong> (13 caídos)</summary>
+<summary><strong>Costa Rica</strong> (12 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| Canal 2 Repretel HD  (Nacional)[Geo-Blocked] | 🟡 *(posible falso positivo)* ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Canal 4 Repretel HD  (Nacional)[Geo-Blocked][Opc.1] | 🟡 *(posible falso positivo)* ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| Canal 2 Repretel HD  (Nacional)[Geo-Blocked] | 🟡 *(posible falso positivo)* ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Canal 6 Repretel HD (Nacional)[Geo-Blocked][Opc.1] | 🟡 *(posible falso positivo)* ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Canal 11 Repretel HD (Nacional)[Geo-Blocked][Opc.1] | 🟡 *(posible falso positivo)* ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | TELETICA 7 HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Canal 11 Repretel SD (Nacional)[Opc.3] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | MultiCinema | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | ¡OPA! HD (Nacional) | 🟡 *(posible falso positivo)* HTTP 403 |
-| Antena Seis TV HD (Grecia - Alajuela) | 🔴 HTTP 404 |
-| TeleBrunca HD (Zona Sur) | 🔴 HTTP 404 |
 | Super Canal | 🟡 *(posible falso positivo)* HTTP 403 |
-| Garabito TV HD (Puntarenas) | 🔴 HTTP 404 |
+| TeleBrunca HD (Zona Sur) | 🔴 HTTP 404 |
 | MultiCinema[Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
+| Garabito TV HD (Puntarenas) | 🔴 HTTP 404 |
 
 </details>
 
@@ -226,7 +216,7 @@
 </details>
 
 <details>
-<summary><strong>Deportes</strong> (20 caídos)</summary>
+<summary><strong>Deportes</strong> (21 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
@@ -242,19 +232,20 @@
 | Azteca Deportes Network HD | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | PowerNation (Internacional) | 🟡 *(posible falso positivo)* HTTP 403 |
 | TNT Sports | 🔴 HTTP 404 |
-| TNT Sports[Opc.3] | 🔴 HTTP 404 |
-| TyC Sports [Opc.3] | 🔴 HTTP 404 |
-| Women's Sports Network (EE.UU.) [EN] | 🔴 HTTP 404 |
-| Mundo Deportivo [No 24/7] | 🔴 TIMEOUT (no respondió a tiempo) |
-| Motorvision TV (Internacional) | 🔴 HTTP 504 |
 | TNT Sports[Opc.2] | 🟡 *(posible falso positivo)* HTTP 403 |
+| TNT Sports[Opc.3] | 🔴 HTTP 404 |
+| TyC Sports | 🔴 HTTP 404 |
+| Women's Sports Network (EE.UU.) [EN] | 🔴 HTTP 404 |
+| TyC Sports [Opc.3] | 🔴 HTTP 404 |
+| Mundo Deportivo [No 24/7] | 🔴 TIMEOUT (no respondió a tiempo) |
 | TNT Sports Premium | 🟡 *(posible falso positivo)* HTTP 403 |
+| Motorvision TV (Internacional) | 🔴 HTTP 504 |
 | Canal del Futbol (Ecuador)[Opc.2] | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
 
 <details>
-<summary><strong>Documentales y Cultura</strong> (12 caídos)</summary>
+<summary><strong>Documentales y Cultura</strong> (13 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
@@ -263,12 +254,13 @@
 | Discovery World HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Animal Planet SD [Opc.3] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | FMH Atlas [Opc.2] | 🔴 HTTP 404 |
-| H2 SD | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Discovery Turbo SD [Opc.2] | 🔴 TIMEOUT (no respondió a tiempo) |
-| Discovery Science SD [Opc.2] | 🔴 TIMEOUT (no respondió a tiempo) |
-| TLC HD [Opc.3] | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Discovery Channel HD [Opc.3] | 🟡 *(posible falso positivo)* HTTP 403 |
+| H2 SD | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Discovery Home & Health SD [Opc.3] | 🟡 *(posible falso positivo)* HTTP 403 |
+| Discovery Turbo SD [Opc.2] | 🔴 TIMEOUT (no respondió a tiempo) |
+| TLC HD [Opc.3] | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| Discovery Science SD [Opc.2] | 🔴 TIMEOUT (no respondió a tiempo) |
+| Nat Geo SD [Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
 | Discovery Science SD [Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
@@ -288,28 +280,29 @@
 | Canal | Motivo |
 |---|---|
 | ESPN HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| ESPN 4 HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| ESPN 3 HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| ESPN 2 HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | ESPN 5 HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| ESPN 3 HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| ESPN 4 HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| ESPN 2 HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | ESPN 6 HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | ESPN 3 HD (Opc.2) | 🔴 HTTP 404 |
-| ESPN Premium HD (Opc.2) | 🔴 TIMEOUT (no respondió a tiempo) |
 | ESPN Premium [Opc.1] | 🟡 *(posible falso positivo)* HTTP 403 |
+| ESPN Premium HD (Opc.2) | 🔴 TIMEOUT (no respondió a tiempo) |
 | ESPN 7 | 🟡 *(posible falso positivo)* HTTP 403 |
 
 </details>
 
 <details>
-<summary><strong>Ecuador</strong> (13 caídos)</summary>
+<summary><strong>Ecuador</strong> (14 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | El Sol Network TV HD [No 24/7] (Machala) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| Teleamazonas HD [Geo-blocked] | 🟡 *(posible falso positivo)* HTTP 403 |
 | VitoTVO HD (Guayas) [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 404 |
 | KCHTV HD (Guayas) [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 404 |
-| Teleamazonas HD [Geo-blocked] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Curiquingue TV HD (Pichincha) | 🔴 HTTP 404 |
+| RTRTV HD (Guayas) | 🔴 HTTP 404 |
 | RTS SD (Nacional) [Opc.2] | 🟡 *(posible falso positivo)* HTTP 403 |
 | TVC SD (Nacional) | 🟡 *(posible falso positivo)* HTTP 403 |
 | Teleamazonas SD (Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
@@ -326,57 +319,54 @@
 
 | Canal | Motivo |
 |---|---|
+| Canal TRV [No 24/7] | 🔴 HTTP 404 |
 | TVC Network HD [No 24/7] | 🔴 HTTP 404 |
-| TVM 25 SD [24/7] | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>El Salvador - TCS</strong> (5 caídos)</summary>
+<summary><strong>El Salvador - TCS</strong> (4 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Canal 4 TCS SD [Opc.2] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| Canal 2 TCS SD | 🟡 *(posible falso positivo)* HTTP 403 |
-| Canal 4 TCS SD | 🟡 *(posible falso positivo)* HTTP 403 |
-| Canal 6 TCS SD | 🟡 *(posible falso positivo)* HTTP 403 |
-| SV+ SD | 🟡 *(posible falso positivo)* HTTP 403 |
+| Canal 2 TCS SD | 🔴 HTTP 502 |
+| Canal 6 TCS SD | 🔴 HTTP 502 |
+| SV+ SD | 🔴 HTTP 502 |
 
 </details>
 
 <details>
-<summary><strong>Entretenimiento / Cine / Series</strong> (23 caídos)</summary>
+<summary><strong>Entretenimiento / Cine / Series</strong> (21 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Narcos, Sicarios y Acción (YouTube) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Canal 5 Del Pueblo (Alcorta / Santa Fe / Argentina) | 🔴 HTTP 404 |
-| NSTV (Cúcuta / Norte de Santander / Colombia) | 🔴 HTTP 404 |
 | Rastros TV (Youtube) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Canal Trece (Andina y Amazonía / Colombia ) | 🟡 *(posible falso positivo)* HTTP 403 |
+| NSTV (Cúcuta / Norte de Santander / Colombia) | 🔴 HTTP 404 |
 | Cheaters en Español | 🟡 *(posible falso positivo)* HTTP 403 |
 | Thema Vive Kanal Drama[Opc.2] | 🔴 HTTP 404 |
 | FilmRise Crímenes Verdaderos | 🟡 *(posible falso positivo)* HTTP 403 |
 | TV Cisne [No 24/7](Ecuador - Loja) | 🔴 HTTP 404 |
 | FilmRise Series Gratis | 🟡 *(posible falso positivo)* HTTP 403 |
-| Max Channel [No 24/7] | 🔴 HTTP 404 |
-| Canal CHD [No 24/7] (Colombia) | 🟡 *(posible falso positivo)* HTTP 403 |
 | AN24 | 🔴 TIMEOUT (no respondió a tiempo) |
+| Canal Pulpo TV [No  24/7] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Latinos TV (España) | 🔴 TIMEOUT (no respondió a tiempo) |
 | Los Simpson Latino | 🔴 HTTP 404 |
 | PTV OnLine | 🔴 HTTP 404 |
 | Casa Grande TV | 🔴 HTTP 404 |
 | Unyka TV [No 24/7] | 🔴 HTTP 404 |
 | SumaQ | 🔴 HTTP 404 |
-| InterConnect | 🔴 HTTP 404 |
 | Buenos Aires TV | 🔴 HTTP 404 |
+| Max Channel [No 24/7] | 🔴 HTTP 404 |
 | Power Vision TV [No 24/7] | 🔴 HTTP 404 |
 | ContacTV [no 24/7] | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>Entretenimiento Premium</strong> (24 caídos)</summary>
+<summary><strong>Entretenimiento Premium</strong> (23 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
@@ -387,45 +377,43 @@
 | Unicable HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Canal Claro HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Telemundo USA [Opc.2] | 🟡 *(posible falso positivo)* HTTP 403 |
-| RCN Novelas SD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| Unicable HD [Opc.3] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Canal Claro SD [Opc.3] | 🔴 HTTP 404 |
 | AXN SD (Opc.2) | 🔴 HTTP 404 |
-| Unicable HD [Opc.3] | 🟡 *(posible falso positivo)* HTTP 403 |
-| Azteca UNO SD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| Azteca UNO SD  [Opc.2] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| Azcorazon HD [Opc.3] | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| RCN Novelas SD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| Distrito Comedia SD (Opc.1) | 🟡 *(posible falso positivo)* HTTP 403 |
+| AMC Series SD [Opc.3] | 🔴 HTTP 404 |
+| Telemundo (Internacional) SD [Opc.3] | 🟡 *(posible falso positivo)* HTTP 403 |
 | TNT Series HD | 🟡 *(posible falso positivo)* HTTP 403 |
 | MTV HD | 🔴 HTTP 404 |
-| Azcorazon HD [Opc.3] | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Telemundo (Internacional) SD [Opc.3] | 🟡 *(posible falso positivo)* HTTP 403 |
-| Distrito Comedia SD (Opc.1) | 🟡 *(posible falso positivo)* HTTP 403 |
 | Comedy Central HD (Opc.1) | 🟡 *(posible falso positivo)* HTTP 403 |
-| AMC HD (Opc.3) | 🔴 TIMEOUT (no respondió a tiempo) |
+| TNT Series SD (Opc.3) | 🔴 TIMEOUT (no respondió a tiempo) |
 | tlnovelas SD [Opc.2] | 🟡 *(posible falso positivo)* HTTP 403 |
 | TNT Novelas SD [Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
-| TNT Series SD (Opc.3) | 🔴 TIMEOUT (no respondió a tiempo) |
+| AMC HD (Opc.3) | 🔴 TIMEOUT (no respondió a tiempo) |
 | CityTV SD | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
 
 <details>
-<summary><strong>España</strong> (16 caídos)</summary>
+<summary><strong>España</strong> (15 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Canal Sur Andalucía | 🟡 *(posible falso positivo)* HTTP 403 |
 | ¡HOLA! Play (Nacional) | 🔴 HTTP 404 |
-| Onda Cádiz | 🟡 *(posible falso positivo)* HTTP 403 |
 | STZ Telebista (Santurtzi - Vizcaya) | 🔴 HTTP 404 |
-| TeleToledo | 🔴 HTTP 400 |
 | Castilla-La Mancha Media | 🔴 HTTP 404 |
-| Canal 33 Madrid | 🔴 HTTP 404 |
+| TeleToledo | 🔴 HTTP 400 |
 | Imás TV [No 24/7] | 🔴 HTTP 404 |
+| Canal 33 Madrid | 🔴 HTTP 404 |
 | Hamaika TV (País Vasco) | 🔴 HTTP 404 |
-| ETB Eventos 2 [Geo-Blocked] (País Vasco) | 🟡 *(posible falso positivo)* HTTP 451 |
 | Popular TV Melilla [No 24/7](Melilla) | 🔴 HTTP 404 |
-| Canal 4 Mancha Centro (Alcázar de San Juan - Ciudad Real) | 🔴 TIMEOUT (no respondió a tiempo) |
+| ETB Eventos 2 [Geo-Blocked] (País Vasco) | 🟡 *(posible falso positivo)* HTTP 451 |
 | +tdp | 🔴 HTTP 404 |
 | 33TV (C. Valenciana) | 🔴 TIMEOUT (no respondió a tiempo) |
+| Onda Cádiz | 🔴 TIMEOUT (no respondió a tiempo) |
 | San Fermín (RTVE)[Geo-blocked] | 🟡 *(posible falso positivo)* HTTP 404 |
 | En Play (RTVE)[Geo-blocked] | 🟡 *(posible falso positivo)* HTTP 404 |
 
@@ -437,27 +425,29 @@
 | Canal | Motivo |
 |---|---|
 | FOX + PREMIER LIGA | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| FOX Sports 2 (USA)[Opc.1] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| FOX Sports | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | FOX Sport Premiumm | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| FOX Sports 3 (USA)[Opc.2] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| FOX Sports | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| FOX Sports 2 (USA)[Opc.1] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| FOX Sports 3 (USA)[Opc.2] | 🔴 TIMEOUT (no respondió a tiempo) |
 | FOX Sports 3 (USA) | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
 
 <details>
-<summary><strong>Guatemala</strong> (11 caídos)</summary>
+<summary><strong>Guatemala</strong> (13 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Canal 13 SD  (Nacional) [Opc.3] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | TV Azteca Guate SD [Opc.2] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| Toto Visión HD [No 24/7] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Guatevisión SD [Opc.2] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| Toto Visión HD [No 24/7] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | TeveGlobo Xela HD [No 24/7] (Quetzaltenango) | 🔴 ERROR SSL/TLS |
 | Teleflix HD [No 24/7] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Canal 9 Coatevision [Twitch] | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html' (no es video)) |
 | Telecable Salcaja | 🟡 *(posible falso positivo)* HTTP 403 |
+| Canal TVQ LIVE HD | 🔴 HTTP 404 |
+| Imagen TV HD (Totonicapan) | 🔴 HTTP 404 |
 | GTV HD [No 24/7] (Guatemala) | 🔴 HTTP 500 |
 | Canal 3 El Super Canal SD [Geo-blocked] | 🟡 *(posible falso positivo)* ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Canal 7 Televisiete SD [Geo-blocked] | 🟡 *(posible falso positivo)* ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
@@ -465,43 +455,47 @@
 </details>
 
 <details>
-<summary><strong>Honduras</strong> (7 caídos)</summary>
+<summary><strong>Honduras</strong> (9 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| VTV SD (Nacional) [Geo-Blocked] | 🟡 *(posible falso positivo)* ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Canal 5 El Líder HD (Nacional)[Opc.2] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| VTV SD (Nacional) [Geo-Blocked] | 🟡 *(posible falso positivo)* ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Deportes TVC SD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | HCH HD (Nacional) | 🔴 ERROR SSL/TLS |
 | Litoral Atlántico HD [No 24/7] (La Ceiba) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| Omega TV [No 24/7] (Nacional) | 🔴 HTTP 404 |
+| TV Centro 27.2 HD (Nacional) | 🔴 HTTP 404 |
 | Sula TV HD (San Pedro Sula) | 🔴 HTTP 404 |
 | Telerayo HD (Comayagua) | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>Infantiles</strong> (18 caídos)</summary>
+<summary><strong>Infantiles</strong> (20 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Semillitas TV | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Cartoonito HD (Opc.2) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | BabyFirst SD | 🔴 HTTP 404 |
+| Canal infantil | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Cartoonito HD (Opc.3) | 🔴 HTTP 404 |
 | Chinola TV (Rep. Dominicana) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| Canal infantil | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Disney Channel HD (Opc.5) | 🟡 *(posible falso positivo)* HTTP 403 |
-| FMH Kids [Opc.3] | 🟡 *(posible falso positivo)* HTTP 403 |
-| Disney Jr HD (Opc.3) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Logos TV Kids (Latam) | 🔴 HTTP 404 |
-| Disney Channel HD (Opc.3) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Plim Plim TV | 🟡 *(posible falso positivo)* HTTP 403 |
-| Dreamswork HD | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| Disney Channel HD (Opc.5) | 🟡 *(posible falso positivo)* HTTP 403 |
+| Canal LMS | 🔴 HTTP 404 |
+| Disney Jr HD (Opc.3) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| FMH Kids [Opc.3] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Baby TV(Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
+| Nickelodeon HD (Opc.3) | 🔴 TIMEOUT (no respondió a tiempo) |
+| Disney Channel HD (Opc.3) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Disney Jr SD (Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
+| Logos TV Kids (Latam) | 🔴 HTTP 404 |
+| Dreamswork HD | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Disney Channel HD (Opc.1) | 🟡 *(posible falso positivo)* HTTP 403 |
-| Magic Kids [No 24/7] | 🔴 HTTP 404 |
 | Cartoon Network SD (Opc.2) | 🔴 TIMEOUT (no respondió a tiempo) |
+| Magic Kids [No 24/7] | 🔴 HTTP 404 |
 
 </details>
 
@@ -511,13 +505,13 @@
 | Canal | Motivo |
 |---|---|
 | N+ Foro (Televisa) (Nacional) | 🟡 *(posible falso positivo)* HTTP 403 |
+| N+ Monterrey (Nuevo León) | 🟡 *(posible falso positivo)* HTTP 403 |
 | RPP TV (Perú - Nacional) | 🔴 ERROR DE RED (InvalidURL) |
 | Venevision Noticias (Venezuela) | 🔴 HTTP 410 |
-| N+ Monterrey (Nuevo León) | 🟡 *(posible falso positivo)* HTTP 403 |
 | N+ Guadalajara (Jalisco) | 🟡 *(posible falso positivo)* HTTP 403 |
 | TVPE Noticias (Perú) | 🟡 *(posible falso positivo)* HTTP 403 (con SSL inválido) |
-| Canal 2000 La Solana HD (Ciudad Real - Castilla-La Mancha) | 🟡 *(posible falso positivo)* HTTP 403 |
 | RTU [No 24/7] (Quito - Ecuador) | 🟡 *(posible falso positivo)* HTTP 403 |
+| Canal 2000 La Solana HD (Ciudad Real - Castilla-La Mancha) | 🔴 HTTP 502 |
 
 </details>
 
@@ -532,7 +526,7 @@
 </details>
 
 <details>
-<summary><strong>México</strong> (12 caídos)</summary>
+<summary><strong>México</strong> (11 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
@@ -541,9 +535,8 @@
 | Las Estrellas HD (Nacional)[v1] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Canal 5 HD (Nacional)[Opc. 1] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Las Estrellas HD (Nacional)[v1](Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
-| Canal 5 SD (Nacional)[Opc.5] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| SQCS Canal 4 SD (Quintana Roo) | 🔴 HTTP 404 |
 | Multimedios Canal 6 HD (CDMX) | 🟡 *(posible falso positivo)* HTTP 403 |
+| SQCS Canal 4 SD (Quintana Roo) | 🔴 HTTP 404 |
 | Canal 5 SD (Nacional)[Opc. 4] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Las Estrellas HD (Nacional)[V2](Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
 | Azteca 7 SD  (México)[Opc. 5] | 🟡 *(posible falso positivo)* HTTP 403 |
@@ -552,21 +545,18 @@
 </details>
 
 <details>
-<summary><strong>Música</strong> (12 caídos)</summary>
+<summary><strong>Música</strong> (9 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | XITE ROCK TV HD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | XITE ROCK TV SD | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| Vorterix (Mendoza) | 🔴 HTTP 404 |
 | Teleritmo (México) | 🟡 *(posible falso positivo)* HTTP 403 |
-| SOY Plancha TV (Costa Rica) | 🟡 *(posible falso positivo)* HTTP 403 |
+| Vorterix (Mendoza) | 🔴 HTTP 404 |
 | VClassic TV (Chile) | 🔴 HTTP 404 |
 | AE Radio TV (Chile) | 🔴 HTTP 404 |
-| Vintage Music (Costa Rica) | 🟡 *(posible falso positivo)* HTTP 403 |
 | Verbena TV [No 24/7] (España) | 🔴 HTTP 404 |
 | Planeta TV [No 24/7](Chile) | 🔴 HTTP 404 |
-| VM Latino [No 24/7](Costa Rica) | 🟡 *(posible falso positivo)* HTTP 403 |
 | Gex TV [No 24/7](Costa Rica) | 🔴 HTTP 404 |
 
 </details>
@@ -577,37 +567,42 @@
 | Canal | Motivo |
 |---|---|
 | C9N HD [Geo-blocked] | 🟡 *(posible falso positivo)* ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| Cáritas TV HD | 🔴 HTTP 404 |
-| Latele HD | 🔴 HTTP 404 |
 | Nanduti HD | 🟡 *(posible falso positivo)* HTTP 403 |
+| Cáritas TV HD | 🔴 HTTP 404 |
 | NPY HD [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 404 |
-| Red Informativa | 🔴 HTTP 404 |
 | SNT Paraguay HD | 🟡 *(posible falso positivo)* HTTP 403 |
+| Latele HD | 🔴 HTTP 404 |
+| Red Informativa | 🔴 HTTP 404 |
 | Productiva TV HD [ No 24/7] | 🔴 HTTP 404 |
-| Suceso TV HD [Not 24/7] | 🔴 HTTP 404 |
-| Union TV | 🔴 HTTP 404 |
 | MiTV [No 24/7] | 🔴 HTTP 404 |
 | Canal 8 Vision TV [No 24/7] | 🔴 HTTP 404 |
 | En Lengua de Senas TV HD [No 24/7] | 🔴 HTTP 404 |
+| Occidental TV HD [No 24/7] | 🔴 HTTP 404 |
 | GEN Paraguay SD [Opc.2] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Canal 8 C&C Producciones HD [No 24/7] | 🔴 HTTP 404 |
+| Union TV | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
 
 <details>
-<summary><strong>Perú</strong> (12 caídos)</summary>
+<summary><strong>Perú</strong> (17 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | USMPTV HD (Lima / Nacional) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| Cosmos | 🔴 HTTP 404 |
+| A1 TV HD [No 24/7][Opc.2] | 🔴 HTTP 404 |
+| Impacto TV Digital SD | 🔴 HTTP 404 |
 | Once TV Digital [Opc.2] | 🔴 HTTP 404 |
 | Intuitiva TV HD (Lima) | 🔴 HTTP 404 |
 | Onda Digital 3 HD [No 24/7](Lima / Nacional) | 🔴 HTTP 404 |
-| Televisión Tarapoto HD [No 24/7] (San Martín) | 🟡 *(posible falso positivo)* HTTP 403 |
+| ATV SD (Nacional)[Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
 | Once TV Digital | 🔴 HTTP 404 |
-| A1 TV HD [No 24/7][Opc.2] | 🔴 HTTP 404 |
 | Willax TV SD(Nacional)[Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
+| Televisión Tarapoto HD [No 24/7] (San Martín) | 🟡 *(posible falso positivo)* HTTP 403 |
 | Visión Sur TV HD [No 24/7] (Arequipa) | 🟡 *(posible falso positivo)* HTTP 403 |
+| Global TV SD (Nacional) [Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
+| Panamericana Televisión SD [Opc.3] | 🔴 TIMEOUT (no respondió a tiempo) |
 | Latina HD (Nacional)[Opc.4] | 🟡 *(posible falso positivo)* HTTP 403 |
 | América Televisión HD | 🟡 *(posible falso positivo)* HTTP 403 |
 | Panamericana Televisión SD [Opc.4] | 🟡 *(posible falso positivo)* HTTP 403 |
@@ -619,29 +614,26 @@
 
 | Canal | Motivo |
 |---|---|
-| Romance | 🔴 HTTP 404 |
+| Cine Español | 🔴 HTTP 404 |
+| Acción | 🔴 HTTP 404 |
+| Sci-Fi | 🔴 HTTP 404 |
 | Drama | 🔴 HTTP 404 |
+| Comedia | 🔴 HTTP 404 |
 | Crimen | 🔴 HTTP 404 |
 | Thrillers | 🔴 HTTP 404 |
-| Cine Español | 🔴 HTTP 404 |
-| Sci-Fi | 🔴 HTTP 404 |
-| Acción | 🔴 HTTP 404 |
+| Romance | 🔴 HTTP 404 |
 | Pelis Top | 🟡 *(posible falso positivo)* HTTP 403 |
-| Comedia | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>Religiosos</strong> (9 caídos)</summary>
+<summary><strong>Religiosos</strong> (6 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| Telefides [No 24/7](Costa Rica) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | TV Solidaria Remar (Argentina) | 🔴 ERROR SSL/TLS |
-| Tele Amiga (Colombia) | 🟡 *(posible falso positivo)* HTTP 403 |
-| CBN Español (Internacional) | 🟡 *(posible falso positivo)* HTTP 403 |
 | Canal 13 Jujuy (Argentina) | 🟡 *(posible falso positivo)* HTTP 403 |
-| Tele Vid (Colombia)[Inestable] | 🟡 *(posible falso positivo)* HTTP 403 |
+| Telefides [No 24/7](Costa Rica) | 🔴 TIMEOUT (no respondió a tiempo) |
 | JN19 (Perú) | 🔴 TIMEOUT (no respondió a tiempo) |
 | Enlace TBN (Internacional) | 🔴 HTTP 503 |
 | EJTV (Internacional) | 🔴 HTTP 503 |
@@ -697,11 +689,11 @@
 
 | Canal | Motivo |
 |---|---|
-| CANAL 57 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
 | CANAL 31 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
 | CANAL 32 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
-| CANAL 56 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
 | CANAL 8 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
+| CANAL 56 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
+| CANAL 57 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
 | CANAL 86 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
 
 </details>
@@ -735,17 +727,16 @@
 </details>
 
 <details>
-<summary><strong>Venezuela</strong> (8 caídos)</summary>
+<summary><strong>Venezuela</strong> (7 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Aguacate TV | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Canal Once Del Zulia [Opc.2] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
-| Venevisión [V3] | 🔴 HTTP 404 |
+| TVES [No 24/7] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Audas TV | 🔴 HTTP 404 |
-| Canal Once Del Zulia | 🔴 HTTP 404 |
-| BTA TV | 🔴 HTTP 404 |
 | TeleVen TV [Geo-Blocked] | 🟡 *(posible falso positivo)* HTTP 403 |
+| Canal Once Del Zulia | 🔴 HTTP 404 |
 | TV Oasis | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
